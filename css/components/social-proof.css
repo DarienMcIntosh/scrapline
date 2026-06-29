@@ -1,0 +1,57 @@
+.social-proof__logos {
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  padding-block: 0.25rem;
+}
+
+.social-proof__logos-track {
+  overflow: hidden;
+  width: 100%;
+}
+
+.social-proof__logos-track:hover .social-proof__logos-inner,
+.social-proof__logos-track:focus-within .social-proof__logos-inner {
+  animation-play-state: paused;
+}
+
+.social-proof__logos-inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  width: max-content;
+  animation: social-proof-marquee 28s linear infinite;
+}
+
+@keyframes social-proof-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-proof__logos-inner {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .social-proof__logos-inner [aria-hidden="true"] {
+    display: none;
+  }
+}
+
+.social-proof__logo {
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.4vw, 1.125rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(250, 250, 248, 0.42);
+}

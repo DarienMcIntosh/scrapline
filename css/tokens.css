@@ -1,0 +1,38 @@
+:root {
+  /* Brand palette */
+  --color-dominant: #141210;
+  --color-accent: #e85d04;
+  --color-accent-hover: #c44f03;
+  --color-accent-active: #a34102;
+  --color-surface: #fafaf8;
+  --color-canvas: #ede8df;
+  --color-stone: #8a8178;
+  --color-charcoal: #3d3832;
+  --color-border: #d6cfc4;
+  --color-inverse: #fafaf8;
+
+  /* Typography */
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Work Sans", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Consolas", monospace;
+
+  /* Scale */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 7rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+
+  --shadow-ui: 0 24px 64px rgba(20, 18, 16, 0.14);
+  --shadow-soft: 0 8px 24px rgba(20, 18, 16, 0.08);
+
+  --max-width: 88rem;
+  --focus-ring: 0 0 0 3px var(--color-surface), 0 0 0 5px var(--color-accent);
+}

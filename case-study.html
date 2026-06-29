@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Case study and conversion logic behind the Scrapline portfolio landing page."
+    />
+    <title>Case Study | Scrapline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components/nav.css" />
+    <link rel="stylesheet" href="css/components/case-study.css" />
+    <link rel="stylesheet" href="css/components/cta.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav" role="banner">
+      <div class="container site-nav__inner">
+        <a class="site-nav__brand" href="index.html" aria-label="Scrapline home">
+          <span class="site-nav__logo">Scrapline</span>
+          <span class="site-nav__tag">Yield intel</span>
+        </a>
+        <a class="btn-primary site-nav__cta" href="index.html#book-walkthrough"
+          >View the landing page</a
+        >
+      </div>
+    </header>
+
+    <main id="main" class="case-study-page">
+      <div class="container">
+        <header class="case-study-page__header">
+          <a class="case-study-page__back" href="index.html">← Back to landing page</a>
+          <p class="section-label">Portfolio case study</p>
+          <h1 class="case-study-page__title">Conversion logic behind Scrapline</h1>
+          <p class="case-study-page__lede">
+            Scrapline is a fictional SaaS product built as a portfolio piece. The notes
+            below explain the brand, layout, and conversion decisions that shaped the
+            landing page. They live here, not on the live page itself.
+          </p>
+        </header>
+
+        <section class="case-study-section" aria-labelledby="product-title">
+          <p class="section-label">Product</p>
+          <h2 id="product-title" class="case-study-section__title">What we made up</h2>
+          <dl class="case-study-dl">
+            <div>
+              <dt>Name</dt>
+              <dd>Scrapline</dd>
+            </div>
+            <div>
+              <dt>Category</dt>
+              <dd>Restaurant yield intelligence (food cost and prep drift analytics)</dd>
+            </div>
+            <div>
+              <dt>Value prop</dt>
+              <dd>Catch margin leaks at the prep board, not in last month's P&amp;L.</dd>
+            </div>
+            <div>
+              <dt>Target user</dt>
+              <dd>Executive chefs and ops directors at 8 to 40 location restaurant groups</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="brand-title">
+          <p class="section-label">Brand</p>
+          <h2 id="brand-title" class="case-study-section__title">Voice and visual system</h2>
+          <p>
+            <em>Personality:</em> Blunt, thermal, ledger-precise. Not "friendly SaaS." The
+            voice sounds like a line cook who also reads the P&amp;L: direct, heat-adjacent
+            metaphors, numbers first.
+          </p>
+
+          <h3 class="case-study-section__subtitle">Color palette</h3>
+          <div class="case-study-table-wrap">
+            <table class="case-study-table">
+              <thead>
+                <tr>
+                  <th scope="col">Role</th>
+                  <th scope="col">Hex</th>
+                  <th scope="col">Usage</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Dominant</td>
+                  <td><span class="swatch" style="background:#141210"></span><code>#141210</code></td>
+                  <td>Nav text, headlines, dark UI panels, footer</td>
+                </tr>
+                <tr>
+                  <td>Accent</td>
+                  <td><span class="swatch" style="background:#E85D04"></span><code>#E85D04</code></td>
+                  <td>CTAs only: primary buttons, featured badge, alert highlights</td>
+                </tr>
+                <tr>
+                  <td>Canvas</td>
+                  <td><span class="swatch" style="background:#EDE8DF"></span><code>#EDE8DF</code></td>
+                  <td>Section backgrounds, card fills</td>
+                </tr>
+                <tr>
+                  <td>Surface</td>
+                  <td><span class="swatch" style="background:#FAFAF8"></span><code>#FAFAF8</code></td>
+                  <td>Page base, light cards</td>
+                </tr>
+                <tr>
+                  <td>Stone</td>
+                  <td><span class="swatch" style="background:#8A8178"></span><code>#8A8178</code></td>
+                  <td>Secondary text, labels</td>
+                </tr>
+                <tr>
+                  <td>Charcoal</td>
+                  <td><span class="swatch" style="background:#3D3832"></span><code>#3D3832</code></td>
+                  <td>Body copy on light backgrounds</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            No blue or purple gradient. Kitchen ops brands read as thermal (charcoal and
+            ember), not cloud software.
+          </p>
+
+          <h3 class="case-study-section__subtitle">Type pairing</h3>
+          <p>
+            <strong>Fraunces</strong> (display) + <strong>Work Sans</strong> (body) +
+            <strong>IBM Plex Mono</strong> (data and UI chrome). Fraunces brings uneven,
+            editorial warmth. Work Sans keeps the body copy straight and utilitarian. Menu
+            poetry, back-office spreadsheets.
+          </p>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="conversion-title">
+          <p class="section-label">Conversion logic</p>
+          <h2 id="conversion-title" class="case-study-section__title">Design decisions</h2>
+
+          <h3 class="case-study-section__subtitle">1. One primary action per viewport</h3>
+          <div class="case-study-table-wrap">
+            <table class="case-study-table">
+              <thead>
+                <tr>
+                  <th scope="col">Section</th>
+                  <th scope="col">Primary action</th>
+                  <th scope="col">Removed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Hero</td>
+                  <td>Run a yield audit on your top 5 SKUs</td>
+                  <td>No secondary "Learn more" link</td>
+                </tr>
+                <tr>
+                  <td>Nav</td>
+                  <td>Same CTA, scrolls to form</td>
+                  <td>No nav menu of dead-end pages</td>
+                </tr>
+                <tr>
+                  <td>Social proof</td>
+                  <td>None (proof only)</td>
+                  <td>Keeps focus on credibility</td>
+                </tr>
+                <tr>
+                  <td>Features</td>
+                  <td>None</td>
+                  <td>Depth before ask</td>
+                </tr>
+                <tr>
+                  <td>Comparison</td>
+                  <td>None</td>
+                  <td>Argument before ask</td>
+                </tr>
+                <tr>
+                  <td>Testimonial</td>
+                  <td>None</td>
+                  <td>Result speaks for itself</td>
+                </tr>
+                <tr>
+                  <td>Pricing</td>
+                  <td>Tier CTAs route to same form</td>
+                  <td>No separate signup flows</td>
+                </tr>
+                <tr>
+                  <td>Final CTA</td>
+                  <td>Book my yield walkthrough</td>
+                  <td>Single email field only</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            <strong>Eye path:</strong> Value prop → proof strip → product depth → argument
+            → social proof → price anchor → conversion form.
+          </p>
+
+          <h3 class="case-study-section__subtitle">2. Visual hierarchy</h3>
+          <ul class="case-study-list">
+            <li>
+              <strong>Hero:</strong> Left-aligned headline with product UI beside it. Eye
+              starts at copy, moves to UI proof, lands on the accent CTA.
+            </li>
+            <li>
+              <strong>Social proof:</strong> Dark band right after the hero interrupts scroll
+              momentum. Stat and logos appear before the user can bounce.
+            </li>
+            <li>
+              <strong>Accent color:</strong> <code>#E85D04</code> appears only on clickable
+              primary actions and alert states, never as decoration.
+            </li>
+          </ul>
+
+          <h3 class="case-study-section__subtitle">3. Friction removed</h3>
+          <ul class="case-study-list">
+            <li>Final form uses one field (work email). No name, company size, or phone gate.</li>
+            <li>No deck download or gated PDF before value is shown.</li>
+            <li>Product UI mockups appear in the hero and feature section, before pricing.</li>
+            <li>Pricing shows per-location math upfront on the primary tier.</li>
+          </ul>
+
+          <h3 class="case-study-section__subtitle">4. Specificity in copy</h3>
+          <div class="case-study-table-wrap">
+            <table class="case-study-table">
+              <thead>
+                <tr>
+                  <th scope="col">Generic (avoided)</th>
+                  <th scope="col">Specific (used)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Get Started</td>
+                  <td>Run a yield audit on your top 5 SKUs</td>
+                </tr>
+                <tr>
+                  <td>Learn More</td>
+                  <td>Removed entirely</td>
+                </tr>
+                <tr>
+                  <td>Trusted by leading companies</td>
+                  <td>847 prep stations monitored this week</td>
+                </tr>
+                <tr>
+                  <td>Save time and money</td>
+                  <td>Recovered 2.3 points of food cost in 6 weeks</td>
+                </tr>
+                <tr>
+                  <td>Flexible pricing</td>
+                  <td>$310/location/mo, priced per location not per login</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Hero and final CTA restate value differently. Hero: catch margin leaks at the
+            prep board. Final CTA: your P&amp;L tells you what happened; Scrapline tells
+            you where it started.
+          </p>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="layout-title">
+          <p class="section-label">Layout system</p>
+          <h2 id="layout-title" class="case-study-section__title">Responsive restructure</h2>
+          <div class="case-study-breakpoints">
+            <article class="case-study-breakpoint">
+              <h4>1440px (default)</h4>
+              <ul>
+                <li>Hero: 52/48 asymmetric grid with contained UI panel</li>
+                <li>Drift feature: 42/58 grid with sticky sidebar</li>
+                <li>Rollout: 55/45 grid, metric card rotated 1.2deg</li>
+                <li>Comparison: status quo column offset down for asymmetry</li>
+                <li>Pricing: Group tier visually elevated above Pilot and Enterprise</li>
+              </ul>
+            </article>
+            <article class="case-study-breakpoint">
+              <h4>1024px</h4>
+              <ul>
+                <li>Hero stacks: copy first, full-width UI below</li>
+                <li>Drift sidebar becomes 3-column strip above the UI</li>
+                <li>Rollout card loses rotation</li>
+                <li>Comparison: Scrapline column moves above status quo</li>
+                <li>Pricing: single column, featured tier on top</li>
+              </ul>
+            </article>
+            <article class="case-study-breakpoint">
+              <h4>768px</h4>
+              <ul>
+                <li>Social proof: stat and logos stack, logos scroll horizontally</li>
+                <li>Drift sidebar collapses to single column</li>
+                <li>Testimonial: stat beside label, then full-width quote</li>
+                <li>Comparison: status quo first, Scrapline second</li>
+                <li>Nav tagline hidden, CTA compacts</li>
+              </ul>
+            </article>
+            <article class="case-study-breakpoint">
+              <h4>375px</h4>
+              <ul>
+                <li>Hero UI rows stack metrics under station names</li>
+                <li>Drift station cards stack metrics vertically</li>
+                <li>Rollout steps tighten to a narrower number column</li>
+                <li>All content stays within the viewport, no horizontal scroll</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="a11y-title">
+          <p class="section-label">Accessibility</p>
+          <h2 id="a11y-title" class="case-study-section__title">WCAG AA targets</h2>
+          <ul class="case-study-list">
+            <li>Semantic landmarks: header, main, section, footer, figure/blockquote</li>
+            <li>Heading order: single h1, h2 per section, h3 for subsections</li>
+            <li>Skip link to main content</li>
+            <li>Focus-visible ring: 3px surface + 5px accent outline</li>
+            <li>Body contrast: <code>#3D3832</code> on <code>#FAFAF8</code> (~9.5:1)</li>
+            <li>Headline contrast: <code>#141210</code> on <code>#FAFAF8</code> (~16:1)</li>
+            <li>CTA contrast: white on <code>#E85D04</code> (~4.6:1)</li>
+            <li>Decorative UI panels use aria-hidden or role="img" with descriptive labels</li>
+            <li>Form input has an associated label element</li>
+          </ul>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="components-title">
+          <p class="section-label">Component map</p>
+          <h2 id="components-title" class="case-study-section__title">Reusable pieces</h2>
+          <div class="case-study-table-wrap">
+            <table class="case-study-table">
+              <thead>
+                <tr>
+                  <th scope="col">Component</th>
+                  <th scope="col">Stylesheet</th>
+                  <th scope="col">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Nav</td>
+                  <td><code>css/components/nav.css</code></td>
+                  <td>Sticky, single CTA</td>
+                </tr>
+                <tr>
+                  <td>Hero</td>
+                  <td><code>css/components/hero.css</code></td>
+                  <td>Split layout + UI mock</td>
+                </tr>
+                <tr>
+                  <td>SocialProof</td>
+                  <td><code>css/components/social-proof.css</code></td>
+                  <td>Post-hero interrupt band</td>
+                </tr>
+                <tr>
+                  <td>FeatureBlock</td>
+                  <td><code>css/components/feature-block.css</code></td>
+                  <td>Drift radar and rollout layouts</td>
+                </tr>
+                <tr>
+                  <td>Comparison</td>
+                  <td><code>css/components/comparison.css</code></td>
+                  <td>Offset status quo column</td>
+                </tr>
+                <tr>
+                  <td>Testimonial</td>
+                  <td><code>css/components/testimonial.css</code></td>
+                  <td>Stat + long quote</td>
+                </tr>
+                <tr>
+                  <td>Pricing</td>
+                  <td><code>css/components/pricing.css</code></td>
+                  <td>Featured tier weighted</td>
+                </tr>
+                <tr>
+                  <td>FinalCTA</td>
+                  <td><code>css/components/cta.css</code></td>
+                  <td>Single-field form</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="case-study-section" aria-labelledby="checklist-title">
+          <p class="section-label">Anti-slop checklist</p>
+          <h2 id="checklist-title" class="case-study-section__title">What we deliberately avoided</h2>
+          <ul class="case-study-checklist">
+            <li>No centered hero with gradient blob</li>
+            <li>No 3-column icon-circle feature grid</li>
+            <li>No stock team imagery. CSS-built product UI only.</li>
+            <li>Asymmetry via comparison offset and rotated rollout card</li>
+            <li>Specific CTAs throughout. No bare "Get Started."</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner">
+        <p>© 2026 Scrapline. Portfolio concept piece.</p>
+        <p>
+          <a href="index.html">Landing page</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

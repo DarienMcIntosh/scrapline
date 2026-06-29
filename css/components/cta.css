@@ -1,0 +1,112 @@
+.final-cta {
+  padding-block: clamp(4rem, 10vw, 7rem);
+  background: var(--color-dominant);
+  color: var(--color-inverse);
+}
+
+.final-cta__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: end;
+}
+
+.final-cta__title {
+  margin: var(--space-sm) 0 var(--space-lg);
+  max-width: 18ch;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.final-cta__lede {
+  margin: 0;
+  max-width: 32rem;
+  font-size: 1.0625rem;
+  color: rgba(250, 250, 248, 0.72);
+}
+
+.final-cta__action {
+  justify-self: end;
+  width: min(100%, 22rem);
+}
+
+.final-cta__form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.final-cta__field label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(250, 250, 248, 0.55);
+}
+
+.final-cta__field input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--color-inverse);
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.final-cta__field input::placeholder {
+  color: rgba(250, 250, 248, 0.35);
+}
+
+.final-cta__fine {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: rgba(250, 250, 248, 0.45);
+}
+
+.site-footer {
+  padding-block: var(--space-xl);
+  background: #0e0c0a;
+  color: rgba(250, 250, 248, 0.45);
+  font-size: 0.8125rem;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.site-footer a {
+  color: rgba(250, 250, 248, 0.65);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--color-inverse);
+}
+
+@media (max-width: 1023px) {
+  .final-cta__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .final-cta__action {
+    justify-self: start;
+    width: 100%;
+    max-width: 28rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .final-cta__action {
+    max-width: none;
+  }
+}

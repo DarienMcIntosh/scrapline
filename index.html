@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Scrapline helps restaurant groups catch margin leaks at the prep board, before they show up in the P&amp;L."
+    />
+    <title>Scrapline | Restaurant Yield Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components/nav.css" />
+    <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/social-proof.css" />
+    <link rel="stylesheet" href="css/components/feature-block.css" />
+    <link rel="stylesheet" href="css/components/comparison.css" />
+    <link rel="stylesheet" href="css/components/testimonial.css" />
+    <link rel="stylesheet" href="css/components/pricing.css" />
+    <link rel="stylesheet" href="css/components/cta.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav" role="banner">
+      <div class="container site-nav__inner">
+        <a class="site-nav__brand" href="#" aria-label="Scrapline home">
+          <span class="site-nav__logo">Scrapline</span>
+          <span class="site-nav__tag">Yield intel</span>
+        </a>
+        <a class="btn-primary site-nav__cta" href="#book-walkthrough"
+          >Run a yield audit</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Built for ops teams running 8 to 40 locations</p>
+            <h1 id="hero-title" class="hero__title">
+              Catch margin leaks at the prep board, <em>not</em> in last month's P&amp;L.
+            </h1>
+            <p class="hero__lede">
+              Scrapline tracks yield drift at every prep station: trim weight, portion
+              variance, prep timing. Fix the leak before the shift ends, not when the
+              accountant calls.
+            </p>
+            <a class="btn-primary" href="#book-walkthrough"
+              >Run a yield audit on your top 5 SKUs</a
+            >
+            <div class="hero__meta" aria-label="Product highlights">
+              <span>No POS swap required</span>
+              <span>Live in 11 days on average</span>
+              <span>Works in commissaries and stores</span>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero-ui">
+              <div class="hero-ui__bar">
+                <span class="hero-ui__title">Tonight's prep drift</span>
+                <span class="hero-ui__badge">3 flags</span>
+              </div>
+              <div class="hero-ui__rows">
+                <div class="hero-ui__row hero-ui__row--alert">
+                  <span class="hero-ui__label">Line 2, salmon portion</span>
+                  <div class="hero-ui__stats">
+                    <span>Down 4.2% on yield</span>
+                    <span class="hero-ui__metric">$186 this shift</span>
+                  </div>
+                </div>
+                <div class="hero-ui__row">
+                  <span class="hero-ui__label">Commissary, mirepoix trim</span>
+                  <div class="hero-ui__stats">
+                    <span>Down 1.1% on yield</span>
+                    <span class="hero-ui__metric">$41 this shift</span>
+                  </div>
+                </div>
+                <div class="hero-ui__row">
+                  <span class="hero-ui__label">Store 07, chicken breakdown</span>
+                  <div class="hero-ui__stats">
+                    <span>Up 0.3% on yield</span>
+                    <span class="hero-ui__metric">On target</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="social-proof" aria-label="Customer proof">
+        <div class="container social-proof__inner">
+          <div class="social-proof__stat">
+            <span class="social-proof__number">847</span>
+            <span class="social-proof__label">prep stations monitored this week</span>
+          </div>
+          <div class="social-proof__logos" aria-label="Restaurant groups using Scrapline">
+            <div class="social-proof__logos-track">
+              <div class="social-proof__logos-inner">
+                <span class="social-proof__logo">Hollow &amp; Co.</span>
+                <span class="social-proof__logo">Northline Kitchens</span>
+                <span class="social-proof__logo">Grate Group</span>
+                <span class="social-proof__logo">Ember Table</span>
+                <span class="social-proof__logo">Line &amp; Ladle</span>
+                <span class="social-proof__logo" aria-hidden="true">Hollow &amp; Co.</span>
+                <span class="social-proof__logo" aria-hidden="true">Northline Kitchens</span>
+                <span class="social-proof__logo" aria-hidden="true">Grate Group</span>
+                <span class="social-proof__logo" aria-hidden="true">Ember Table</span>
+                <span class="social-proof__logo" aria-hidden="true">Line &amp; Ladle</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="feature-block feature-block--drift"
+        aria-labelledby="feature-drift-title"
+      >
+        <div class="container">
+          <header class="feature-block__header">
+            <p class="section-label">Core capability</p>
+            <h2 id="feature-drift-title" class="feature-block__title">
+              Yield drift radar
+            </h2>
+            <p class="feature-block__lede">
+              One view across every station. Scrapline compares live prep output to your
+              own specs, not industry averages, and catches drift before it spreads through
+              the week.
+            </p>
+          </header>
+
+          <div class="feature-drift">
+            <aside class="feature-drift__sidebar">
+              <div class="feature-drift__point feature-drift__point--active">
+                <h3>Station-level, not category-level</h3>
+                <p>
+                  See the line, the cook, the batch. Not a vague note that "proteins are off."
+                </p>
+              </div>
+              <div class="feature-drift__point">
+                <h3>Dollar impact per shift</h3>
+                <p>
+                  Every alert shows estimated margin bleed in dollars, the way your GM
+                  actually thinks about it.
+                </p>
+              </div>
+              <div class="feature-drift__point">
+                <h3>Spec from your recipes</h3>
+                <p>
+                  Baselines come from your yield sheets, not a generic benchmark database.
+                </p>
+              </div>
+            </aside>
+
+            <div
+              class="feature-drift__ui"
+              id="drift-radar"
+              role="region"
+              aria-label="Interactive drift radar demo"
+            >
+              <div class="drift-panel">
+                <div class="drift-panel__header">
+                  <h3 class="drift-panel__heading" id="drift-radar-heading">
+                    West cluster drift radar
+                  </h3>
+                  <div class="drift-panel__tabs" role="tablist" aria-label="Drift radar time range">
+                    <button
+                      type="button"
+                      class="drift-panel__tab drift-panel__tab--active"
+                      role="tab"
+                      aria-selected="true"
+                      aria-controls="drift-radar-panel"
+                      id="drift-tab-days"
+                      data-view="days"
+                    >
+                      7 days
+                    </button>
+                    <button
+                      type="button"
+                      class="drift-panel__tab"
+                      role="tab"
+                      aria-selected="false"
+                      aria-controls="drift-radar-panel"
+                      id="drift-tab-shift"
+                      data-view="shift"
+                    >
+                      Shift
+                    </button>
+                    <button
+                      type="button"
+                      class="drift-panel__tab"
+                      role="tab"
+                      aria-selected="false"
+                      aria-controls="drift-radar-panel"
+                      id="drift-tab-sku"
+                      data-view="sku"
+                    >
+                      SKU
+                    </button>
+                  </div>
+                </div>
+                <div
+                  class="drift-chart"
+                  id="drift-radar-panel"
+                  role="tabpanel"
+                  aria-labelledby="drift-tab-days"
+                ></div>
+                <div class="drift-stations" id="drift-stations"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="feature-block feature-block--rollout"
+        aria-labelledby="feature-rollout-title"
+      >
+        <div class="container feature-rollout">
+          <div class="feature-rollout__copy">
+            <p class="section-label">Use case</p>
+            <h2 id="feature-rollout-title">Roll out to 14 stores without retraining the kitchen</h2>
+            <p>
+              Most food-cost tools stall in the commissary. Scrapline ships with station
+              templates your chefs already use: scale sheets, breakdown logs, trim bins.
+              Adoption doesn't need a corporate mandate.
+            </p>
+            <ol class="rollout-steps">
+              <li class="rollout-step">
+                <span class="rollout-step__num" aria-hidden="true">01</span>
+                <div class="rollout-step__content">
+                  <h3>Import your top 20 SKUs</h3>
+                  <p>Upload existing yield specs or pull from your recipe database.</p>
+                </div>
+              </li>
+              <li class="rollout-step">
+                <span class="rollout-step__num" aria-hidden="true">02</span>
+                <div class="rollout-step__content">
+                  <h3>Pilot two stores and one commissary</h3>
+                  <p>We map stations to your existing prep flow. No new hardware.</p>
+                </div>
+              </li>
+              <li class="rollout-step">
+                <span class="rollout-step__num" aria-hidden="true">03</span>
+                <div class="rollout-step__content">
+                  <h3>Clone configs across the group</h3>
+                  <p>Push working templates to new locations in batches, not one-offs.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="rollout-card" aria-label="Rollout result metric">
+            <p class="section-label">Avg. pilot to group</p>
+            <p class="rollout-card__metric">11<span aria-hidden="true">.</span><span style="font-size:0.55em">days</span></p>
+            <p class="rollout-card__caption">
+              from first store live to cluster-wide monitoring
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="comparison" aria-labelledby="comparison-title">
+        <div class="container">
+          <header class="comparison__intro">
+            <div>
+              <p class="section-label">Why Scrapline</p>
+              <h2 id="comparison-title" class="comparison__title">
+                Spreadsheets tell you what broke. We tell you where.
+              </h2>
+            </div>
+            <p class="comparison__note">
+              Most tools roll everything up by category after the fact. Scrapline works
+              at the station level in real time. That's where margin actually leaks.
+            </p>
+          </header>
+
+          <div class="comparison__grid">
+            <div class="comparison__column comparison__column--status">
+              <h3>Status quo</h3>
+              <ul class="comparison__list">
+                <li>Monthly P&amp;L review, with the leak already baked into COGS</li>
+                <li>Inventory variance reports with no station attribution</li>
+                <li>Generic benchmarks that ignore your prep specs</li>
+                <li>Ops team spends hours reconciling spreadsheets</li>
+                <li>"Food cost is high" with no clear next step</li>
+              </ul>
+            </div>
+            <div class="comparison__column comparison__column--scrapline">
+              <h3>Scrapline</h3>
+              <ul class="comparison__list">
+                <li>Shift-level drift alerts with dollar impact attached</li>
+                <li>Station, cook, and batch attribution out of the box</li>
+                <li>Baselines from your own yield sheets and recipes</li>
+                <li>One dashboard, no reconciliation theater</li>
+                <li>"Fix Line 2 salmon portioning before dinner." Specific. Today.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial" aria-labelledby="testimonial-title">
+        <div class="container testimonial__layout">
+          <aside class="testimonial__aside">
+            <p class="section-label" id="testimonial-title">Proof</p>
+            <p class="testimonial__result">2.3<span>pts</span></p>
+            <p class="testimonial__result-label">food cost recovered in 6 weeks</p>
+          </aside>
+
+          <figure class="testimonial__quote">
+            <blockquote cite="#">
+              <p>
+                "We'd been stuck at 31% food cost for two quarters. Scrapline flagged trim
+                drift at two stores we'd missed completely. Different cooks, same bad habit
+                on salmon breakdown. We fixed it in a week. The P&amp;L didn't move for a
+                month, but the prep boards did on day three."
+              </p>
+            </blockquote>
+            <footer>
+              <cite>Marcus Chen</cite>
+              <span>Director of Culinary Ops, Hollow &amp; Co., 14 locations</span>
+            </footer>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <header class="pricing__header">
+            <p class="section-label">Pricing</p>
+            <h2 id="pricing-title" class="pricing__title">
+              Priced per location, not per login
+            </h2>
+            <p class="pricing__lede">
+              Chefs don't share seats. You shouldn't pay like they do.
+            </p>
+          </header>
+
+          <div class="pricing__grid">
+            <article class="pricing-card" aria-labelledby="tier-pilot">
+              <h3 id="tier-pilot" class="pricing-card__tier">Pilot</h3>
+              <p class="pricing-card__price">$420<small>/location/mo</small></p>
+              <p class="pricing-card__desc">
+                Two stores plus one commissary. Prove drift detection before you scale.
+              </p>
+              <ul class="pricing-card__list">
+                <li>Up to 3 locations</li>
+                <li>20 SKU yield specs</li>
+                <li>Shift-level alerts</li>
+                <li>Email support</li>
+              </ul>
+              <a class="btn-primary" href="#book-walkthrough">Start a pilot</a>
+            </article>
+
+            <article
+              class="pricing-card pricing-card--featured"
+              aria-labelledby="tier-group"
+            >
+              <span class="pricing-card__badge">Most groups start here</span>
+              <h3 id="tier-group" class="pricing-card__tier">Group</h3>
+              <p class="pricing-card__price">$310<small>/location/mo</small></p>
+              <p class="pricing-card__desc">
+                8 to 40 locations. Cluster dashboards, config cloning, dedicated onboarding.
+              </p>
+              <ul class="pricing-card__list">
+                <li>Unlimited SKUs and station templates</li>
+                <li>Cluster drift radar</li>
+                <li>Commissary-to-store traceability</li>
+                <li>Slack and phone support</li>
+                <li>Quarterly yield review with our team</li>
+              </ul>
+              <a class="btn-primary" href="#book-walkthrough"
+                >Book a group walkthrough</a
+              >
+            </article>
+
+            <article class="pricing-card" aria-labelledby="tier-enterprise">
+              <h3 id="tier-enterprise" class="pricing-card__tier">Enterprise</h3>
+              <p class="pricing-card__price">Custom</p>
+              <p class="pricing-card__desc">
+                40+ locations, franchise models, or ERP integrations.
+              </p>
+              <ul class="pricing-card__list">
+                <li>SSO and API access</li>
+                <li>Custom data retention</li>
+                <li>On-site rollout support</li>
+              </ul>
+              <a class="btn-primary" href="#book-walkthrough">Talk to sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="book-walkthrough"
+        class="final-cta"
+        aria-labelledby="final-cta-title"
+      >
+        <div class="container final-cta__grid">
+          <div>
+            <p class="section-label">Next step</p>
+            <h2 id="final-cta-title" class="final-cta__title">
+              Your P&amp;L tells you what happened. Scrapline tells you where it started.
+            </h2>
+            <p class="final-cta__lede">
+              20-minute walkthrough. We'll run your top five SKUs against last month's prep
+              logs and show you where margin walked out the back door.
+            </p>
+          </div>
+
+          <div class="final-cta__action">
+            <form class="final-cta__form" action="#" method="post">
+              <div class="final-cta__field">
+                <label for="email">Work email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="ops@yourgroup.com"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn-primary">
+                Book my yield walkthrough
+              </button>
+              <p class="final-cta__fine">
+                One field. No deck download. We'll send a calendar link within 4 hours.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner">
+        <p>© 2026 Scrapline. Portfolio concept piece.</p>
+        <p>
+          <a href="case-study.html">Case study and conversion notes</a>
+        </p>
+      </div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
